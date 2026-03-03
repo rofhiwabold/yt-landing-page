@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="img/favicon-96x96.png" sizes="96x96" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/293abf4b96.js" crossorigin="anonymous"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <title>YouTube</title>
+</head>
+
+<body>
+
+  <!-- CATEGORY BANNER -->
+  <div class="categories">
+    <button class="category active">All</button>
+    <button class="category">Music</button>
+    <button class="category">Gaming</button>
+    <button class="category">News</button>
+    <button class="category">Podcasts</button>
+    <button class="category">Visual arts</button>
+    <button class="category">Source code</button>
+    <button class="category">Data type</button>
+    <button class="category">HTML</button>
+    <button class="category">APIs</button>
+    <button class="category">Software Engineer</button>
+    <button class="category">Manual tester</button>
+  </div>
+
+  <div class="container">
+
+    <!-- HEADER / NAVIGATION -->
+    <header>
+      <nav class="main-nav">
+        <ul class="nav-menu">
+          <li class="nav-menu-li gray-bg">
+            <i class="fa-solid fa-bars fa-xl"></i>
+          </li>
+          <li class="nav-menu-li">
+            <a href="#" class="main-nav-link">
+              <img src="images/YouTube-Logo.png" alt="YT Logo" class="logo">
+            </a>
+          </li>
+        </ul>
+
+        <ul class="main-nav">
+          <li class="nav-menu-li nav-search-li">
+            <div class="nav-search-box">
+              <input type="text" class="nav-search-input" placeholder="Search">
+              <button class="magnifying-glass-container">
+                <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+              </button>
+            </div>
+          </li>
+          <li class="nav-menu-li mic-bg microphone">
+            <i class="fa-solid fa-microphone fa-lg"></i>
+          </li>
+        </ul>
+
+        <ul class="main-nav">
+          <li class="nav-menu-li ellipsis">
+            <i class="fa-solid fa-ellipsis-vertical"></i>
+          </li>
+          <li class="nav-menu-li sign-in-li">
+            <a href="#" class="main-nav-link sign-in-link">
+              <i class="fa-regular fa-user fa-lg"></i> Sign in
+            </a>
+          </li>
+          <li class="nav-menu-li sign-in-user">
+            <a href="#" class="main-nav-link sign-in-link">
+              <i class="fa-regular fa-user fa-lg"></i>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <div class="content-layout">
+
+      <!-- SIDEBAR -->
+      <aside class="sidebar">
+
+        <!-- MAIN NAVIGATION -->
+        <a href="#" class="sidebar-link">
+          <span class="material-symbols-outlined">home</span>
+          <span>Home</span>
+        </a>
+        <a href="#" class="sidebar-link">
+          <span class="material-symbols-outlined">smart_display</span>
+          <span>Shorts</span>
+        </a>
+        <a href="#" class="sidebar-link">
+          <span class="material-symbols-outlined">history</span>
+          <span>History</span>
+        </a>
+        <a href="#" class="sidebar-link">
+          <span class="material-symbols-outlined">playlist_play</span>
+          <span>Playlist</span>
+        </a>
+        <a href="#" class="sidebar-link">
+          <span class="material-symbols-outlined">schedule</span>
+          <span>Watch Later</span>
+        </a>
+        <a href="#" class="sidebar-link">
+          <span class="material-symbols-outlined">thumb_up</span>
+          <span>Liked Videos</span>
+        </a>
+
+        <hr style="margin: 1rem 0; border: none; border-top: 1px solid #ddd;">
+
+        <!-- EXPLORE SECTION -->
+        <h4 class="sidebar-heading">Explore</h4>
+        <a href="#" class="sidebar-link">
+          <span class="material-symbols-outlined">music_note</span>
+          <span>Music</span>
+        </a>
+        <a href="#" class="sidebar-link">
+          <span class="material-symbols-outlined">sports_esports</span>
+          <span>Gaming</span>
+        </a>
+        <a href="#" class="sidebar-link">
+          <span class="material-symbols-outlined">newspaper</span>
+          <span>News</span>
+        </a>
+        <a href="#" class="sidebar-link">
+          <span class="material-symbols-outlined">expand_more</span>
+          <span>Show More</span>
+        </a>
+
+        <hr style="margin: 1rem 0; border: none; border-top: 1px solid #ddd;">
+
+        <!-- MORE FROM YOUTUBE -->
+        <h4 class="sidebar-heading">More from YouTube</h4>
+        <a href="#" class="sidebar-link brand premium">
+          <span class="yt-icon">▶</span>
+          <span>YouTube Premium</span>
+        </a>
+        <a href="#" class="sidebar-link brand studio">
+          <span class="yt-icon">⬢</span>
+          <span>YouTube Studio</span>
+        </a>
+        <a href="#" class="sidebar-link brand music">
+          <span class="yt-icon">▶</span>
+          <span>YouTube Music</span>
+        </a>
+        <a href="#" class="sidebar-link brand kids">
+          <span class="yt-icon">▶</span>
+          <span>YouTube Kids</span>
+        </a>
+
+        <!-- SETTINGS AREA -->
+        <a href="#" class="sidebar-link">
+          <span class="material-symbols-outlined">settings</span>
+          <span>Settings</span>
+        </a>
+        <a href="#" class="sidebar-link">
+          <span class="material-symbols-outlined">flag</span>
+          <span>Report history</span>
+        </a>
+        <a href="#" class="sidebar-link">
+          <span class="material-symbols-outlined">help</span>
+          <span>Help</span>
+        </a>
+        <a href="#" class="sidebar-link">
+          <span class="material-symbols-outlined">feedback</span>
+          <span>Send Feedback</span>
+        </a>
+
+        <!-- FOOTER -->
+        <div class="sidebar-footer">
+          <a href="#">About</a>
+          <a href="#">Press</a>
+          <a href="#">Copyright</a>
+          <a href="#">Contact us</a>
+          <a href="#">Creator</a>
+          <a href="#">Advertise</a>
+          <a href="#">Developers</a>
+          <a href="#">Terms</a>
+          <a href="#">Privacy</a>
+          <a href="#">Policy & Safety</a>
+          <a href="#">How YouTube works</a>
+          <a href="#">Test new features</a>
+          <br>
+          <span>© 2026 Google LLC</span>
+        </div>
+
+      </aside>
+
+      <!-- MAIN CONTENT -->
+      <main class="videos-main">
+
+        <!-- VIDEOS GRID -->
+        <section class="videos-container">
+          <!-- Video item -->
+          <div class="video">
+            <img src="images/mahle.png" alt="Weekly Vlog Thumbnail" class="yt-thumbnail">
+            <div class="video-info-container">
+              <div class="yt-avatar-container">
+                <img src="images/mahlepp.jpg" alt="MAHLE MAJOLA channel avatar" class="channel-avatar">
+              </div>
+              <div class="yt-video-text">
+                <h4 class="yt-video-title">
+                  Weekly Vlog | 10km race | My relationship ended | Kitchen updates | Venting
+                </h4>
+                <p class="channel-name">MAHLE MAJOLA</p>
+                <p class="video-views">28K views · 1 month ago</p>
+              </div>
+            </div>
+          </div>
+          <div class="video">
+            <img src="images/annatoria.png" alt="" class="yt-thumbnail">
+            <div class="video-info-container">
+              <div class="yt-avatar-container">
+                <img src="images/Annatoriaprrofile.jpg" alt="channel avatar" class="channel-avatar">
+              </div>
+              <div class="yt-video-text">
+                <h4 class="yt-video-title">Your Grace Is Enough Song Cover 
+                   |Annatoria covers</h4>
+                <p class="channel-name">Annatoria</p>
+                <p class="video-views">2M views 5 months ago</p>
+              </div>
+            </div>
+          </div>
+          <div class="video">
+            <img src="images/abbeyojomu.png" alt="" class="yt-thumbnail">
+            <div class="video-info-container">
+              <div class="yt-avatar-container">
+                <img src="images/prayer_profile.jpg" alt="channel avatar" class="channel-avatar">
+              </div>
+              <div class="yt-video-text">
+                <h4 class="yt-video-title">(POWERFUL SOAKING WORSHIP) HOLYGHOST TAKE OVER
+                  abbey Ojomu</h4>
+                <p class="channel-name">Prayer Power</p>
+                <p class="video-views">25K views 7 days ago</p>
+              </div>
+            </div>
+          </div>
+          <div class="video">
+            <img src="images/atikaleisi.png" alt="" class="yt-thumbnail">
+            <div class="video-info-container">
+              <div class="yt-avatar-container">
+                <img src="images/atikailesiprofile.jpg" alt="channel avatar" class="channel-avatar">
+              </div>
+              <div class="yt-video-text">
+                <h4 class="yt-video-title">CAMPING IN HEAVY RAIN WITH THE COMFORT OF HOME ☔</h4>
+                <p class="channel-name">Atik aleisi</p>
+                <p class="video-views">10m views 1 month ago</p>
+              </div>
+            </div>
+          </div>
+          <div class="video">
+            <img src="images/brunomars.png" alt="" class="yt-thumbnail">
+            <div class="video-info-container">
+              <div class="yt-avatar-container">
+                <img src="images/brunomarsprofile.jpg" alt="channel avatar" class="channel-avatar">
+              </div>
+              <div class="yt-video-text">
+                <h4 class="yt-video-title">Love the way you are | Bruno Mars
+                </h4>
+                <p class="channel-name">Bruno Mars</p>
+                <p class="video-views">44m views 10 years ago</p>
+              </div>
+            </div>
+          </div>
+          <div class="video">
+            <img src="images/nakaanddom.png" alt="" class="yt-thumbnail">
+            <div class="video-info-container">
+              <div class="yt-avatar-container">
+                <img src="images/nakaanddomprofile.jpg" alt="channel avatar" class="channel-avatar">
+              </div>
+              <div class="yt-video-text">
+                <h4 class="yt-video-title">pray for us, dubai is scary 
+                   | Naka and Dom
+                </h4>
+                <p class="channel-name">Naka And Dom</p>
+                <p class="video-views">414K views Streamed 4 days ago</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="shorts-title-container">
+          <img src="images/shorts.png" alt="shorts icon">
+          <h3 class="shorts-title">Shorts</h3>
+        </div>
+        <div class="yt-shorts-container">
+          <div class="yt-short">
+            <img src="images/speed.png" alt="yt short" class="yt-short-thumbnail">
+            <p class="yt-short-title">iShowSpeed and girlfriend answer questions</p>
+            <p class="short-views">4.8m views</p>
+          </div>
+          <div class="yt-short">
+            <img src="images/best.png" alt="yt short" class="yt-short-thumbnail">
+            <p class="yt-short-title">Best movie i have ever watched</p>
+            <p class="short-views">62K views</p>
+          </div>
+          <div class="yt-short mobile-short">
+            <img src="images/tyler.png" alt="" class="yt-short-thumbnail">
+            <p class="yt-short-title">Why Tyler Perry did not want to date Taraj P"</p>
+            <p class="short-views">704K views</p>
+          </div>
+          <div class="yt-short desktop-short">
+            <img src="images/balloons.png" alt="" class="yt-short-thumbnail">
+            <p class="yt-short-title">Ballons passed by our caravan at our camping site
+            <p class="short-views">126K views</p>
+          </div>
+          <div class="yt-short desktop-short">
+            <img src="images/grace.png" alt="" class="yt-short-thumbnail">
+            <p class="yt-short-title"> What i bought at china fake shopping center</p>
+            <p class="short-views">935K views</p>
+          </div>
+        </div>
+        <div class="videos-container">
+          <div class="video">
+            <img src="images/wildnout.png" alt="" class="yt-thumbnail">
+            <div class="video-info-container">
+              <div class="yt-avatar-container">
+                <img src="images/wildnoutprofile.jpg" alt="channel avatar" class="channel-avatar">
+              </div>
+              <div class="yt-video-text">
+                <h4 class="yt-video-title">The disrespect was loud on WildnOut</h4>
+                <p class="channel-name">WildnOut</p>
+                <p class="video-views">355K Streamed 4 days ago</p>
+              </div>
+            </div>
+          </div>
+          <div class="video">
+            <img src="images/nkosinathisibiya.png" alt="" class="yt-thumbnail">
+            <div class="video-info-container">
+              <div class="yt-avatar-container">
+                <img src="images/nkosinathisibiyaprofile.jpg" alt="channel avatar" class="channel-avatar">
+              </div>
+              <div class="yt-video-text">
+                <h4 class="yt-video-title">Day in the life of a Software Engineer| Office Day
+                </h4>
+                <p class="channel-name">Nkosinathi sibiya</p>
+                <p class="video-views">3K views 1 month ago</p>
+              </div>
+            </div>
+          </div>
+          <div class="video">
+            <img src="images/expo.png" alt="" class="yt-thumbnail">
+            <div class="video-info-container">
+              <div class="yt-avatar-container">
+                <img src="images/exponentapiprofile.jpg" alt="channel avatar" class="channel-avatar">
+              </div>
+              <div class="yt-video-text">
+                <h4 class="yt-video-title">API's explained in just few seconds
+                </h4>
+                <p class="channel-name">exponent</p>
+                <p class="video-views">215K views 6 days ago</p>
+              </div>
+            </div>
+          </div>
+          <div class="video">
+            <img src="images/mirayatech.png" alt="" class="yt-thumbnail">
+            <div class="video-info-container">
+              <div class="yt-avatar-container">
+                <img src="images/mirayatechprofile.jpg" alt="channel avatar" class="channel-avatar">
+              </div>
+              <div class="yt-video-text">
+                <h4 class="yt-video-title">Batman (1989) | Becoming The Joker | ClipZone: Villains & Heroes
+                </h4>
+                <p class="channel-name">MirayaTech
+                </p>
+                <p class="video-views">1.6M views 1 year ago</p>
+              </div>
+            </div>
+          </div>
+          <div class="video">
+            <img src="images/gifts.png" alt="" class="yt-thumbnail">
+            <div class="video-info-container">
+              <div class="yt-avatar-container">
+                <img src="images/thegiftsofjoyprofile.jpg" alt="channel avatar" class="channel-avatar">
+              </div>
+              <div class="yt-video-text">
+                <h4 class="yt-video-title">Life Update, shein haul,i think im getting fat</h4>
+                <p class="channel-name">thegiftsofjoy</p>
+                <p class="video-views">12k views 10 days ago</p>
+              </div>
+            </div>
+          </div>
+          <div class="video">
+            <img src="images/apiauth.png" alt="" class="yt-thumbnail">
+            <div class="video-info-container">
+              <div class="yt-avatar-container">
+                <img src="images/dylancoleprofile.jpg" alt="channel avatar" class="channel-avatar">
+              </div>
+              <div class="yt-video-text">
+                <h4 class="yt-video-title">Best API authentication explanation </h4>
+                <p class="channel-name">Dylan Cole</p>
+                <p class="video-views">148K views 4 years ago</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+</body>
+
+</html>
